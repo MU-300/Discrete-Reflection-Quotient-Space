@@ -66,7 +66,7 @@ A physical trihedral kaleidoscope constructed with dihedral angles $`(45^\circ, 
 | Boundary Condition (Exterior)<br>（境界条件：輪ゴムの掛け方） | Emergent Quotient Image (Interior)<br>（内部に結像する剰余空間） |
 | :---: | :---: |
 | **1. Oblique Loop across All 3 Mirrors**<br>（3枚の鏡すべてを斜めに横断）<br><img src="assets/B3_Trihedral_Mirror_Exterior.png" width="320"> | **Bilateral Pentagon Orbit**<br>（線対称五角形の閉軌道）<br><img src="assets/B3_Pentagon_Reflection_Image.png" width="320"> |
-| **2. Perpendicular to Mirror B ($A_3$ Extraction)**<br>（鏡Bに垂直交差：$90^\circ$ 鏡映の無効化）<br><img src="assets/A3_Mirror_Exterior.jpg" width="320"> | **Regular Tetrahedron ($A_3$: 3-fold Symmetry)**<br>（正四面体：$60^\circ$ 周りの3回対称結像）<br><img src="assets/A3_Tetrahedron_Reflection_Image.png" width="320"> |
+| **2. Perpendicular to Mirror B ($A_3$ Extraction)**<br>（鏡Bに垂直交差： $90^\circ$  鏡映の無効化）<br><img src="assets/A3_Mirror_Exterior.jpg" width="320"> | **Regular Tetrahedron ($A_3$: 3-fold Symmetry)**<br>（正四面体： $60^\circ$  周りの3回対称結像）<br><img src="assets/A3_Tetrahedron_Reflection_Image.png" width="320"> |
 
 #### Geometric Projection Diagram / 幾何学的射影図解
 
