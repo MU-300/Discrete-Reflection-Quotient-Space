@@ -65,7 +65,7 @@ A physical trihedral kaleidoscope constructed with dihedral angles $`(45^\circ, 
 
 | $B_3$ Trihedral Mirror Exterior<br>（ $B_3$  三角錐ミラー外観） | Pentagon Reflection Image<br>（五角形閉軌道の結像） |  $A_3$  Tetrahedron Reflection Image<br>（ $A_3$  正四面体の結像） |
 | :---: | :---: | :---: |
-| <img src="assets/B3_Trihedral_Mirror_Exterior.png" width="260"> | <img src="assets/B3_Pentagon_Reflection_Image.png" width="260"> | <img src="assets/A3_Tetrahedron_Reflection_Image.png" width="260"> |
+| <img src="assets/B3_Trihedral_Mirror_Exterior.png" width="260"> | <img src="assets/B3_Pentagon_Reflection_Image.png" width="260"> | <img src="assets/A3_Tetrahedron_Reflection_Image.jpg" width="260"> |
 
 #### Geometric Projection Diagram / 幾何学的射影図解
 
