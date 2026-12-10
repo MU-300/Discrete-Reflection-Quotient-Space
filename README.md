@@ -63,9 +63,10 @@ A physical trihedral kaleidoscope constructed with dihedral angles $`(45^\circ, 
 
 ### Visual Verification / 実物検証画像
 
-|  $B_3$  Trihedral Mirror Exterior<br>（ $B_3$  三角錐ミラー外観） | Pentagon Reflection Image<br>（五角形閉軌道の結像） | $A_3$ Tetrahedron Reflection Image<br>（ $A_3$  正四面体の結像） |
-| :---: | :---: | :---: |
-| <img src="assets/B3_Trihedral_Mirror_Exterior.png" width="260"> | <img src="assets/B3_Pentagon_Reflection_Image.png" width="260"> | <img src="assets/A3_Tetrahedron_Reflection_Image.jpg" width="260"> |<img src="assets/A3_Trihedral_Mirror_Exterior.jpg" width="260"> | 
+| Boundary Condition (Exterior)<br>（境界条件：輪ゴムの掛け方） | Emergent Quotient Image (Interior)<br>（内部に結像する剰余空間） |
+| :---: | :---: |
+| **1. Oblique Loop across All 3 Mirrors**<br>（3枚の鏡すべてを斜めに横断）<br><img src="assets/B3_Trihedral_Mirror_Exterior.png" width="320"> | **Bilateral Pentagon Orbit**<br>（線対称五角形の閉軌道）<br><img src="assets/B3_Pentagon_Reflection_Image.png" width="320"> |
+| **2. Perpendicular to Mirror B ($A_3$ Extraction)**<br>（鏡Bに垂直交差：$90^\circ$ 鏡映の無効化）<br><img src="assets/A3_Mirror_Exterior.jpg" width="320"> | **Regular Tetrahedron ($A_3$: 3-fold Symmetry)**<br>（正四面体：$60^\circ$ 周りの3回対称結像）<br><img src="assets/A3_Tetrahedron_Reflection_Image.png" width="320"> |
 
 #### Geometric Projection Diagram / 幾何学的射影図解
 
