@@ -73,12 +73,6 @@ A physical trihedral kaleidoscope constructed with dihedral angles $`(45^\circ, 
   <img src="assets/B3_Base_A3_Extraction_Diagram.png" width="600" alt="B3 Base Diagram and A3 Extraction">
 </p>
 
-#### Geometric Projection Diagram / 幾何学的射影図解
-
-<p align="center">
-  <img src="assets/B3_Base_A3_Extraction_Diagram.png" width="600" alt="B3 Base Diagram and A3 Extraction">
-</p>
-
 ---
 
 ## 3. Dimensional Hierarchy of Fundamental Chambers / 次元階層と基本領域（小部屋）の総数
