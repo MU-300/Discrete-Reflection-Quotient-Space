@@ -61,6 +61,12 @@ A physical trihedral kaleidoscope constructed with dihedral angles $`(45^\circ, 
 | **鏡A（左辺）の縁に着色 ** （ $`45^\circ`$ 頂点に生成点） | $` W_J \cong A_2 `$（$` 6 `$ ） | $` 48 \div 6 = \mathbf{8} `$ |**正八面体（ $` B_3`$ ：正三角形8面）** |
 | **小部屋の内部（バルク）に生成点 ** | $`W_J = \{1\} `$ （$`1 `$ ） | $` 48 \div 1 = \mathbf{48} `$ |**切頂八面体（ $` B_3`$ ：48頂点・14面）** |
 
+### Visual Verification / 実物検証画像
+
+![B3 Trihedral Mirror Exterior](assets/B3_Trihedral_Mirror_Exterior.png)
+![B3 Pentagon Reflection Image](assets/B3_Pentagon_Reflection_Image.png)
+![B3 Base A3 Extraction Diagram](assets/B3_Base_A3_Extraction_Diagram.png)
+
 ---
 
 ## 3. Dimensional Hierarchy of Fundamental Chambers / 次元階層と基本領域（小部屋）の総数
