@@ -1,7 +1,9 @@
 # Discrete Reflection Geometry and Quotient Space Emergence ( $`W / W_J`$)
 # 離散鏡映幾何学と剰余空間（商空間 $`W / W_J`$ ）の創発モデル
 
-[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
+* Author: Moriaki Mizuno
+* [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25475993.svg)](https://doi.org/10.5281/zenodo.25475993)
+* License: CC0 1.0 Universal (Public Domain)
 
 ---
 
